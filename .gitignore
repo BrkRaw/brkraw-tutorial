@@ -1,3 +1,10 @@
 /data/
 /outputs/
 /.ipynb_checkpoints/
+
+# Local AI agent guidance (not version controlled)
+AGENTS.md
+CLAUDE.md
+
+# Local copies of tutorial data (not version controlled)
+notebooks/data/
